@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the exact edition using the version DOI."
+title: "The Steps of Humility and Pride"
+authors:
+  - name: "Bernard of Clairvaux"
+type: dataset
+version: "1.0"
+date-released: "2026-12-02"
+doi: "10.5281/zenodo.24739457"
+url: "https://regulabenedicti.org/library/steps/v1.0/"
+license: CC-BY-4.0
+preferred-citation:
+  type: book
+  title: "The Steps of Humility and Pride"
+  authors:
+    - name: "Bernard of Clairvaux"
+  editors:
+    - family-names: Junyor
+      given-names: Brian
+  publisher:
+    name: "Regula Benedicti Trust"
+  year: 2026
+  edition: "1.0"
+  doi: "10.5281/zenodo.24739457"
+  url: "https://regulabenedicti.org/library/steps/v1.0/"
