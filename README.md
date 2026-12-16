@@ -1,11 +1,9 @@
 # The Steps of Humility and Pride
 
-Bernard of Clairvaux. Translated and edited by Brian Junyor. Regula Benedicti Trust. Version 1.0 · 2026-12-02.
+Bernard of Clairvaux. The Steps of Humility and Pride. Edited and translated by Brian Junyor. Regula Benedicti Trust, version 1.1.1.
 
-Original English translation and editorial material © 2026 Brian Junyor, CC BY 4.0. The historical Latin is in the public domain.
+[Library edition](https://regulabenedicti.org/library/steps/v1.1.1/) · [Version DOI](https://doi.org/10.5281/zenodo.25260891) · [Previous version DOI](https://doi.org/10.5281/zenodo.25251412)
 
-Official text: https://regulabenedicti.org/library/steps/v1.0/
+The English translation, editorial transcription, and notes are licensed under CC BY 4.0. The historical Latin is in the public domain.
 
-Version DOI: https://doi.org/10.5281/zenodo.24739457
-
-Historical Latin: Migne PL 182, cols. 939–972.
+The versioned ZIP contains the editorial sources and export tooling. The versioned TEI is the exact paired release text.
