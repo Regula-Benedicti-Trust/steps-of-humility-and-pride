@@ -1,11 +1,27 @@
 # The Steps of Humility and Pride
 
-Bernard of Clairvaux. Translated and edited by Brian Junyor. Regula Benedicti Trust. Version 1.0 · 2026-12-02.
+Bernard of Clairvaux. A Modern English Translation with Latin Source Texts.
+Edited by Brian Junyor. Regula Benedicti Trust. RBT-002, version 1.2.
 
-Original English translation and editorial material © 2026 Brian Junyor, CC BY 4.0. The historical Latin is in the public domain.
+The English translation, notes and editorial matter are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Latin text
+is in the public domain. Linked manuscript images remain subject to their
+libraries’ terms. Included typefaces are distributed under the SIL Open Font
+License; see their license files.
 
-Official text: https://regulabenedicti.org/library/steps/v1.0/
+The approved bilingual model is in `book/`. `edition.json` holds the exact
+version metadata; no edition text is edited in an export. The kit builds the
+complete HTML, EPUB, plain text and TEI files.
 
-Version DOI: https://doi.org/10.5281/zenodo.24739457
+```sh
+python -m pip install lxml
+python build-digital.py book dist --release --tei-schema /path/to/tei_all.rng
+python check-digital.py book dist
+java -jar /path/to/epubcheck.jar dist/steps-v1.2.epub
+```
 
-Historical Latin: Migne PL 182, cols. 939–972.
+The official TEI All schema is maintained at
+<https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng>.
+To regenerate the cover image, install Pillow and run `python make-cover.py`.
+The standalone HTML embeds fonts so it can be read offline. The EPUB leaves
+reading typography and page colors to the reader’s app.
